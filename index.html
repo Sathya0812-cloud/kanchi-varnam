@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanchi Varnam | The Art of Kanchipuram Silk</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button class="brand" data-nav="home">KANCHI VARNAM<small>THE ART OF KANCHIPURAM SILK</small></button>
+  <nav>
+    <button data-nav="home">HOME</button>
+    <button data-nav="collection">COLLECTION</button>
+    <button data-nav="story">OUR STORY</button>
+  </nav>
+  <button id="bagIcon" aria-label="Open shopping bag">
+    <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="count">0</b>
+  </button>
+</header>
+
+<main>
+  <div class="intro">
+    <h1>THE ETERNAL ART OF SILK.</h1>
+    <p>Six timeless colours. Generations of craftsmanship.</p>
+    <small>Discover the beauty of Kanchipuram, one weave at a time.</small>
+  </div>
+  <div id="stage">
+    <div id="scroller"><div id="track"><div id="spot"></div><div class="rail"></div><div id="tag"></div></div></div>
+  </div>
+  <button class="arrow" id="prev" aria-label="Previous saree">&#8249;</button>
+  <button class="arrow" id="next" aria-label="Next saree">&#8250;</button>
+  <button id="shopBag" aria-label="Open shopping bag"><i></i><span>KANCHI<br>VARNAM<em>SILKS</em></span></button>
+</main>
+
+<dialog id="product">
+  <button class="close" aria-label="Close">&times;</button>
+  <div class="detail">
+    <img id="pImg" alt="">
+    <div>
+      <h2 id="pName"></h2>
+      <p class="price" id="pPrice"></p>
+      <p id="pDesc"></p>
+      <dl id="pFacts"></dl>
+      <button class="cta" id="add">ADD TO BAG</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="cart" class="side">
+  <button class="close" aria-label="Close">&times;</button>
+  <h2>Your bag</h2>
+  <div id="lines"></div>
+  <p class="sub">Subtotal <b id="subtotal"></b></p>
+  <button class="cta" id="enquire">CONTINUE TO ENQUIRY</button>
+</dialog>
+
+<dialog id="enquiry">
+  <button class="close" aria-label="Close">&times;</button>
+  <h2>Send an enquiry</h2>
+  <form id="form">
+    <label>Your name<input name="name" required></label>
+    <label>Phone number<input name="phone" type="tel" required pattern="[0-9+ ]{8,15}"></label>
+    <label>Message<textarea name="msg" rows="3"></textarea></label>
+    <button class="cta">OPEN EMAIL TO SEND</button>
+  </form>
+</dialog>
+
+<dialog id="story">
+  <button class="close" aria-label="Close">&times;</button>
+  <h2>Our story</h2>
+  <p>Kanchipuram has long been known for its silk: dense weaves, contrasting borders and the glow of zari. Kanchi Varnam gathers six colours of that tradition into one showroom, so you can take your time with each.</p>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
